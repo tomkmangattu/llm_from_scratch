@@ -6,6 +6,12 @@ GPT-2 weights.
 
 Full plan, schedule, and reasoning: [STUDY_PLAN.md](STUDY_PLAN.md).
 
+## Latest Achievement
+
+The second training artifact has been trained using Kaggle and fine-tuned to answer
+math questions. This moves the project beyond the implementation and training
+foundations into a model that can adapt to a useful, specific task.
+
 ## Setup
 
 ```
